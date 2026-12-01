@@ -78,7 +78,7 @@ body {
   }
   
   .intereses h2 {
-    color: #1976d2;
+    color: #ff3300;
   }
   
   .intereses ul {
@@ -197,7 +197,7 @@ body {
   /* Contenedor general de las pestañas */
 .trayectoria-tabs {
   margin: 2rem auto;
-  max-width: 800px;
+  max-width: 1200px;
 }
 
 /* Barra de botones */
@@ -241,7 +241,9 @@ body {
 .tab-content.active {
   display: block;
 }
-
+.tab-content img{
+  width: 500px;
+}
 @keyframes fadeIn {
   from { opacity: 0; }
   to { opacity: 1; }
