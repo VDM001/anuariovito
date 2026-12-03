@@ -1,55 +1,59 @@
-@import url('https://fonts.googleapis.com/css2?family=Delius&family=Irish+Grover&family=Luckiest+Guy&display=swap');
-
-
 body {
     margin: 0;
     font-family: "Delius", system-ui;
-    background: linear-gradient(to bottom right,rgb(166, 144, 231),teal);
-    color: #333;
+    background: linear-gradient(to bottom right, #F8E8E5, #fa5a82);
+    color: #493331;
   }
   
   .contenedor {
     min-width: 500px;
     width: 80%;
     margin: 60px auto;
-    background: #fff;
+    background: #FFF9F2;
     padding: 40px;
     border-radius: 20px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 15px rgb(184, 32, 58);
     animation: fadeUpZoom 1s ease;
   }
   
   /* --- PERFIL --- */
-  header {
+header {
     font-family: "Irish Grover", cursive;
     position: relative;
     height: 350px;
-    background-image: url('recursos/fotos/fondo_portada1.jpg');
-    border-radius:10px 10px 0 0;
-    background-attachment: fixed;
+
+    background-image: url('recursos/fotos/fotoportada.jfif');
+    background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
-    transition: background-position 0.1s;
-  }
+
+    border-radius: 10px 10px 0 0;
+}
   .perfil {
     text-align: center;
     margin-bottom: 30px;
       
   }
-  .perfil h1{
-    font-size:3em;
-    text-shadow:2px 1px white;
-  }
+.perfil {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+}
   
-  .foto-perfil {
-    width: 200px;
-    height: 200px;
+.foto-perfil {
+    width: 220px;
+    height: 220px;
     object-fit: cover;
+    object-position: center top;
     border-radius: 50%;
-    box-shadow: 0 0 10px rgba(0,0,0,0.2);
-    margin-bottom: 10px;
-  }
+    border: 3px solid #ee5f77;
+    box-shadow: 0 4px 12px rgba(111, 29, 42, 0.25);
+    position: relative;
+    z-index: 2;
+}
   
   /* --- HISTORIA --- */
   .historia {
@@ -69,7 +73,7 @@ body {
   .imagen-lateral {
     width: 300px;
     border-radius: 15px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 10px rgba(111, 29, 42, 0.12);
   }
   
   /* --- LISTADO --- */
@@ -78,7 +82,7 @@ body {
   }
   
   .intereses h2 {
-    color: #ff3300;
+    color: #9E293F;
   }
   
   .intereses ul {
@@ -100,8 +104,8 @@ body {
   /* --- BOTÓN VOLVER --- */
   .volver {
     display: inline-block;
-    background-color:  #1976d2;
-    color: white;
+    background-color: #8E2438;
+    color: #FFF9F2;
     padding: 10px 20px;
     border-radius: 10px;
     text-decoration: none;
@@ -109,7 +113,7 @@ body {
   }
   
   .volver:hover {
-    background: teal;
+    background: #B94B5C;
   }
   
   /* --- ANIMACIONES --- */
@@ -134,18 +138,13 @@ body {
     }
   }
   
-
-
-
-
-
 /* --- ACORDEÓN --- */
 .preguntas {
     margin-top: 40px;
   }
   
   .preguntas h2 {
-    color: #1976d2;
+    color: #8E2438;
     text-align: center;
     margin-bottom: 20px;
   }
@@ -157,8 +156,8 @@ body {
   
   .acordeon-btn {
     width: 100%;
-    background: #1976d2;
-    color: white;
+    background: #8E2438;
+    color: #FFF9F2;
     cursor: pointer;
     padding: 15px;
     border: none;
@@ -171,11 +170,11 @@ body {
   }
   
   .acordeon-btn:hover {
-    background: teal;
+    background: #B94B5C;
   }
   
   .acordeon-contenido {
-    background: #f1f1f1;
+    background: #F6EAE6;
     border-radius: 0 0 10px 10px;
     margin-bottom: 10px;
     padding: 0 15px;
@@ -193,6 +192,39 @@ body {
     padding: 15px;
     max-height: 200px;
   }
+
+  .trayecto {
+    text-align: center;
+  }
+
+  .foto-trayecto {
+    display: none;
+    margin: 20px;
+    width: 70%;
+  }
+
+  .foto-trayecto img {
+    width: 60%;
+    height: 500px;
+    object-fit: contain;
+    border-radius: 10px;
+  }
+
+  .foto-trayecto p {
+    font-weight: bold;
+  }
+
+  .carrusel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }  
+
+  .trayecto button {
+    padding: 10px;
+    cursor: pointer;
+  }
   
   /* Contenedor general de las pestañas */
 .trayectoria-tabs {
@@ -203,12 +235,12 @@ body {
 /* Barra de botones */
 .tab-buttons {
   display: flex;
-  border-bottom: 2px solid #ccc;
+  border-bottom: 2px solid #D9B8B4;
   gap: 5px;
 }
 
 .tab-btn {
-  background-color: #f1f1f1;
+  background-color: #F3E4DF;
   border: none;
   outline: none;
   cursor: pointer;
@@ -220,19 +252,19 @@ body {
 }
 
 .tab-btn:hover {
-  background-color: #ddd;
+  background-color: #E7C8C3;
 }
 
 .tab-btn.active {
-  background-color: #333; /* Cambia este color por el principal de tu anuario */
-  color: #fff;
+  background-color: #6F1D2A;
+  color: #FFF9F2;
 }
 
 /* Paneles de contenido */
 .tab-content {
   display: none;
   padding: 20px;
-  border: 1px solid #ccc;
+  border: 1px solid #db7064;
   border-top: none;
   border-radius: 0 0 8px 8px;
   animation: fadeIn 0.4s;
@@ -241,10 +273,15 @@ body {
 .tab-content.active {
   display: block;
 }
-.tab-content img{
-  width: 500px;
+
+/* Fotos de primaria, secundaria y demás etapas */
+.tab-content img {
+    width: 500px;
+
 }
+
 @keyframes fadeIn {
   from { opacity: 0; }
   to { opacity: 1; }
 }
+
