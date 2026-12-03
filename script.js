@@ -61,3 +61,24 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById(nombreEtapa).classList.add('active');
     evento.currentTarget.classList.add('active');
   }
+  //carrusel
+  let fotoActual = 0;
+let fotos = document.querySelectorAll(".foto-trayecto");
+fotos[0].style.display = "block";
+function anterior() {
+    fotos[fotoActual].style.display = "none";
+    fotoActual--;
+    if (fotoActual < 0) {
+        fotoActual = fotos.length - 1;
+    }
+    fotos[fotoActual].style.display = "block";
+}
+
+function siguiente() {
+    fotos[fotoActual].style.display = "none";
+    fotoActual++;
+    if (fotoActual >= fotos.length) {
+        fotoActual = 0;
+    }
+    fotos[fotoActual].style.display = "block";
+}
